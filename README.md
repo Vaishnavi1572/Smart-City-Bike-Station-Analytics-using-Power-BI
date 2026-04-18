@@ -37,7 +37,7 @@ The dataset was imported from a CSV file and processed using **Power BI (Power Q
 
 ---
 
-## Dashboard
+## 📈 Dashboard
 
 <img width="1789" height="1002" alt="image" src="https://github.com/user-attachments/assets/1b71a444-d9fb-4dbb-ae72-940390b2048b" />
 
